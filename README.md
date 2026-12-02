@@ -1,6 +1,6 @@
 # Portafolio de Nicolás David Naranjo Barrios
 
-Portafolio personal de un desarrollador Full Stack y React Native junior en Bucaramanga, Colombia.
+Portafolio personal de un desarrollador Full Stack y React Native junior en Piedecuesta, Santander, Colombia.
 
 **Sitio:** https://mi-portafolio-kappa-seven.vercel.app/
 
