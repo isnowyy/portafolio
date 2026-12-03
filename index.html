@@ -73,7 +73,7 @@ a{color:inherit}
 
 .about p{max-width:60ch;margin-bottom:1.1rem}
 .about p:first-child{font-size:clamp(1.35rem,2.2vw,1.7rem);line-height:1.4;margin-bottom:1.6rem}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin-top:2.5rem;padding-top:1.5rem;border-top:3px solid var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:2.5rem;padding-top:1.5rem;border-top:3px solid var(--ink)}
 .facts dt{font-family:var(--display);font-weight:800;font-variation-settings:'wdth' 125;font-size:clamp(1.7rem,2.6vw,2.2rem);line-height:1;letter-spacing:-.02em}
 .facts dd{font-size:1rem;color:var(--ink-soft);margin-top:.4rem;line-height:1.4}
 
@@ -198,13 +198,12 @@ body{font-size:1.0625rem}
 <div class="wrap sec-grid">
 <h2 class="sec-title" data-i18n="about.title">Sobre mí</h2>
 <div class="about">
-<p data-i18n="about.p1">Trabajo como desarrollador de software junior en Lean Solutions Group. Por mi cuenta creé Wayrex, una plataforma que conecta a las personas con negocios y proveedores de servicios cercanos según su ubicación.</p>
-<p data-i18n="about.p2">En Wayrex me encargo del producto completo: la app móvil, el frontend web, la base de datos, los pagos y las automatizaciones. Trabajo con React Native (Expo), Next.js, TypeScript, Node.js y Supabase con PostGIS, automatizo procesos con n8n e integro pagos con Wompi.</p>
+<p data-i18n="about.p1">Trabajo como desarrollador de software junior en Lean Solutions Group y, por mi cuenta, desarrollo apps móviles y web con mapas, pagos y datos geoespaciales.</p>
+<p data-i18n="about.p2">Me encargo del producto completo: la app móvil, el frontend web, la base de datos, los pagos y las automatizaciones. Trabajo con React Native (Expo), Next.js, TypeScript, Node.js y Supabase con PostGIS, automatizo procesos con n8n e integro pagos con Wompi.</p>
 <p data-i18n="about.p3">Vivo en Piedecuesta, Santander, y trabajo de forma remota con clientes de Colombia y de otros países.</p>
 <dl class="facts">
 <div><dt data-i18n="fact.1t">Desde 2026</dt><dd data-i18n="fact.1">desarrollando software</dd></div>
-<div><dt>3</dt><dd data-i18n="fact.2">proyectos completados</dd></div>
-<div><dt>1</dt><dd data-i18n="fact.3">app móvil en desarrollo activo</dd></div>
+<div><dt>4</dt><dd data-i18n="fact.2">proyectos completados</dd></div>
 </dl>
 </div>
 </div>
@@ -214,14 +213,6 @@ body{font-size:1.0625rem}
 <div class="wrap sec-grid">
 <h2 class="sec-title" data-i18n="projects.title">Proyectos</h2>
 <ul class="projects">
-<li class="project featured">
-<div class="project-head">
-<h3 class="project-name">Wayrex</h3>
-<span class="project-kind" data-i18n="p1.kind">Proyecto propio · App móvil y web</span>
-</div>
-<p class="project-desc" data-i18n="p1.desc">Plataforma de servicios basada en geolocalización que conecta usuarios con negocios y proveedores cercanos. Tiene mapa interactivo, tres roles (usuario, VIP y negocio) y pagos integrados.</p>
-<p class="project-stack">React Native, Expo, Next.js, Supabase, PostGIS, Wompi</p>
-</li>
 <li class="project">
 <div class="project-head">
 <h3 class="project-name" data-i18n="p2.name">Medición de terrenos con dron</h3>
@@ -237,6 +228,21 @@ body{font-size:1.0625rem}
 </div>
 <p class="project-desc" data-i18n="p3.desc">Gestiona la asignación de tutorías con flujos automatizados en n8n, registra cada solicitud en Google Sheets y avisa cuando hay disponibilidad.</p>
 <p class="project-stack">n8n, Telegram, Google Sheets</p>
+<div class="project-links">
+<a href="https://github.com/isnowyy/evaluacion-n8n/blob/main/tutorbotevaluacion.json" target="_blank" rel="noopener" data-i18n="link.code">Ver código</a>
+</div>
+</li>
+<li class="project">
+<div class="project-head">
+<h3 class="project-name">CoWorkHub</h3>
+<span class="project-kind" data-i18n="p5.kind">API REST y web</span>
+</div>
+<p class="project-desc" data-i18n="p5.desc">Gestiona una red de coworking: sedes, salas, membresías y reservas. Evita reservas duplicadas aunque lleguen al mismo tiempo, controla las horas de cada miembro y limita el acceso según el rol con JWT.</p>
+<p class="project-stack">Java 21, Spring Boot, Spring Security, JPA, MySQL, JWT, Swagger</p>
+<div class="project-links">
+<a href="https://github.com/isnowyy/coworkhub" target="_blank" rel="noopener" data-i18n="link.code">Ver código</a>
+<a href="https://github.com/isnowyy/coworkhub/tree/main/docs/evidencias" target="_blank" rel="noopener" data-i18n="link.evidence">Ver evidencias</a>
+</div>
 </li>
 <li class="project">
 <div class="project-head">
@@ -378,20 +384,20 @@ en: {
 'hero.status': 'Open to jobs and freelance projects',
 'hero.cta1': 'See projects', 'hero.cta2': 'Email me',
 'about.title': 'About',
-'about.p1': 'I work as a junior software developer at Lean Solutions Group. On my own, I built Wayrex, a platform that connects people with nearby businesses and service providers based on their location.',
-'about.p2': 'At Wayrex I handle the whole product: the mobile app, the web frontend, the database, payments and automations. I work with React Native (Expo), Next.js, TypeScript, Node.js and Supabase with PostGIS, automate processes with n8n and integrate payments with Wompi.',
+'about.p1': 'I work as a junior software developer at Lean Solutions Group and, on my own, I build mobile and web apps with maps, payments and geospatial data.',
+'about.p2': 'I handle the whole product: the mobile app, the web frontend, the database, payments and automations. I work with React Native (Expo), Next.js, TypeScript, Node.js and Supabase with PostGIS, automate processes with n8n and integrate payments with Wompi.',
 'about.p3': 'I live in Piedecuesta, Santander, Colombia, and work remotely with clients in Colombia and abroad.',
-'fact.1t': 'Since 2026', 'fact.1': 'building software', 'fact.2': 'completed projects', 'fact.3': 'mobile app in active development',
+'fact.1t': 'Since 2026', 'fact.1': 'building software', 'fact.2': 'completed projects',
 'projects.title': 'Projects',
-'p1.kind': 'Personal project · Mobile and web app',
-'p1.desc': 'Geolocation-based services platform that connects users with nearby businesses and providers. It has an interactive map, three roles (user, VIP and business) and built-in payments.',
 'p2.name': 'Land surveying with drones', 'p2.kind': 'Freelance project · Web system and drone',
 'p2.desc': 'Measures land from drone flights: it captures images, processes them with photogrammetry and shows the areas on a web map.',
 'p3.kind': 'Telegram bot',
 'p3.desc': 'Manages tutoring assignments with automated n8n workflows, logs every request in Google Sheets and sends alerts when slots open up.',
 'p4.name': 'Coffee roast classifier', 'p4.kind': 'Computer vision',
 'p4.desc': 'Identifies the roast level of coffee beans in real time using the camera. The model was trained with Teachable Machine and runs 100% in the browser with TensorFlow.js.',
-'link.demo': 'Try the demo', 'link.code': 'View code',
+'p5.kind': 'REST API and web',
+'p5.desc': 'Manages a coworking network: locations, rooms, memberships and bookings. It prevents double bookings even when they arrive at the same time, tracks each member\'s hours and restricts access by role with JWT.',
+'link.demo': 'Try the demo', 'link.code': 'View code', 'link.evidence': 'View evidence',
 'skills.title': 'What I work with',
 's1.name': 'Frontend and mobile', 's1.desc': 'Responsive, accessible mobile apps and web interfaces.',
 's2.name': 'Backend and data', 's2.desc': 'APIs, geospatial databases and business logic.',
